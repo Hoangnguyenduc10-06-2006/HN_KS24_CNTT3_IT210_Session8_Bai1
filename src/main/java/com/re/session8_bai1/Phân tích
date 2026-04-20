@@ -1,0 +1,3 @@
+
+- @NotNull nên việc validate chuỗi không thành công do null thì vẫn có thể trống nên sẽ bị lọt dữ liệu rác vào DB
+- controller nhận @RequestBody AddressDto nhưng thếu @Valid.
